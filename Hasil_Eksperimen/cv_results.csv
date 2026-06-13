@@ -1,0 +1,6 @@
+Model,CV Accuracy (K-Fold),Train-Test Accuracy,AUC,SD
+Logistic Regression,0.7382,0.7299,0.81,0.0382
+KNN,0.8875,0.8815,0.94,0.0259
+SVM,0.8898,0.9005,0.95,0.0326
+Decision Tree,0.8708,0.891,0.89,0.0405
+Random Forest,0.9135,0.9147,0.95,0.0377
